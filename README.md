@@ -4,12 +4,14 @@ A simple Google Chrome interface mockup built with HTML and CSS.
 
 ## Features
 
-* Chrome-style browser interface
-* Tabs and address bar
-* Navigation buttons
-* Bookmarks bar
-* New Tab page
-* Responsive layout
+- Chrome-style header
+- Navigation links
+- Hero section
+- Chrome logo
+- Download button
+- Update Chrome link
+- WebM video
+- Responsive layout
 
 ## Technologies
 
